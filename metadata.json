@@ -1,0 +1,6 @@
+{
+  "name": "NexusBiz OS",
+  "description": "Modern enterprise business management SaaS platform for revenue analytics, CRM, invoicing, and team operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
